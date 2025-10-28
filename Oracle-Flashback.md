@@ -96,3 +96,27 @@ Assume, database is abruptly closed and doesn't work in starting.
 ## To verify, 
 
 <img width="731" height="193" alt="image" src="https://github.com/user-attachments/assets/6eaf837a-80d6-4c76-accf-ad0871b4242c" />
+
+# 8. Transactional Level flashback
+
+<img width="1252" height="636" alt="image" src="https://github.com/user-attachments/assets/a92ce6fa-7277-492c-8669-a580204b1dd1" />
+
+.
+
+<img width="961" height="347" alt="image" src="https://github.com/user-attachments/assets/b2cd1384-198f-4525-a27a-c98216969ef2" />
+
+.
+
+<img width="1267" height="662" alt="image" src="https://github.com/user-attachments/assets/a7c2f017-ba93-41b4-af88-74bb26413429" />
+
+.
+
+<img width="1322" height="670" alt="image" src="https://github.com/user-attachments/assets/c5bfe13c-474c-47a3-8fe3-70d69d7019ec" />
+
+.
+
+<img width="1707" height="137" alt="image" src="https://github.com/user-attachments/assets/a9262ffb-db8e-4b2d-b2d2-2f4ce4bfa804" />
+
+## To verify,
+
+<img width="1216" height="517" alt="image" src="https://github.com/user-attachments/assets/31d360ce-4500-419a-8e6c-56d45436afc6" />
