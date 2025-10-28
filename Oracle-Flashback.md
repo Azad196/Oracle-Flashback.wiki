@@ -67,3 +67,32 @@
 
 # 7. Database level flashback
 
+<img width="827" height="217" alt="image" src="https://github.com/user-attachments/assets/67637e99-350a-405d-8358-3fcea011b2a2" />
+
+.
+
+<img width="952" height="302" alt="image" src="https://github.com/user-attachments/assets/85d2dd35-2765-47cc-84d1-b40f98cd7896" />
+
+.
+
+<img width="765" height="282" alt="image" src="https://github.com/user-attachments/assets/d30bed7f-3667-4350-a7f3-6ae8bcdc2ae4" />
+
+.
+
+<img width="818" height="143" alt="image" src="https://github.com/user-attachments/assets/d0b0d230-e4b8-40f0-9672-b5b9fac1139e" />
+
+Assume, database is abruptly closed and doesn't work in starting.
+
+<img width="887" height="252" alt="image" src="https://github.com/user-attachments/assets/2a77d96d-4be5-4bdc-a77f-5c4a1717b2f9" />
+
+.
+
+<img width="1838" height="627" alt="image" src="https://github.com/user-attachments/assets/ab5e2e12-e1a9-4d75-92c1-0e20a989040f" />
+
+.
+
+<img width="952" height="232" alt="image" src="https://github.com/user-attachments/assets/39f29933-b350-4393-a5b1-7d5018078316" />
+
+## To verify, 
+
+<img width="731" height="193" alt="image" src="https://github.com/user-attachments/assets/6eaf837a-80d6-4c76-accf-ad0871b4242c" />
