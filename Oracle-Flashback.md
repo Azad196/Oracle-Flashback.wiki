@@ -1,0 +1,69 @@
+# 1. What is Flashback?
+## Ans: Flashback is a powerful data recovery feature of Oracle database.
+## It lets us view or restore data to a previous state without needing to restore a backup.
+
+# 2. Purpose of Flashback:
+
+## It is used to fix accidental operation such as:
+
+## 1. Deteted rows by mistake.
+## 2. Wrong UPDATE or TRUNCATE command.
+## 3. Dropped a table accidentally.
+## 4. Need to revert a table or database to an earlier point in time.
+
+# 3. Types of Flashback:
+
+## 1. Table level
+## 2. Database level
+## 3. Transactional level
+
+# 4. To check whether database is in flashback mode or not.
+
+## Ans: 
+<img width="722" height="150" alt="image" src="https://github.com/user-attachments/assets/ce22d5d3-752a-470f-ada5-1122262bb090" />
+
+# 5. To turn ON Flashback mode.
+
+## Ans:
+<img width="712" height="138" alt="image" src="https://github.com/user-attachments/assets/7dca876a-d6be-4673-80ff-8268b4cd4a63" />
+
+.
+
+<img width="886" height="255" alt="image" src="https://github.com/user-attachments/assets/e671f663-279e-411f-b490-4e64602ca6d5" />
+
+.
+
+<img width="727" height="138" alt="image" src="https://github.com/user-attachments/assets/e5b1c3f0-a6fc-4099-85ed-97a5fed79c29" />
+
+## To verify,
+
+<img width="808" height="196" alt="image" src="https://github.com/user-attachments/assets/0cc40985-7512-452e-b0a3-fcb07e614cb1" />
+
+.
+
+<img width="1078" height="312" alt="image" src="https://github.com/user-attachments/assets/8f1aa81d-260b-4606-8608-4b6b14fc00bc" />
+
+.
+
+<img width="942" height="291" alt="image" src="https://github.com/user-attachments/assets/8214cbbf-b912-4a45-805b-9a302af332ea" />
+
+
+# 6. Table Level Flashback
+
+<img width="1895" height="313" alt="image" src="https://github.com/user-attachments/assets/b5c1ddc5-3b6f-45c6-990e-41c9f7f1bfea" />
+
+.
+
+<img width="1217" height="572" alt="image" src="https://github.com/user-attachments/assets/3240c080-84d3-45dc-b371-767399569221" />
+
+.
+
+<img width="1097" height="327" alt="image" src="https://github.com/user-attachments/assets/d14e5925-64fa-4f37-b12d-ce49abdae34d" />
+
+.
+
+<img width="1222" height="575" alt="image" src="https://github.com/user-attachments/assets/9c72b2f6-21b6-4dfb-be88-ac4cb8f1dbac" />
+
+
+# 7. Database level flashback
+
